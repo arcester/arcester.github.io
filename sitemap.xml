@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://arcester.github.io/paella/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arcester.github.io/paella/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arcester.github.io/paella/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arcester.github.io/paella/"/>
+  </url>
+  <url>
+    <loc>https://arcester.github.io/paella/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arcester.github.io/paella/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arcester.github.io/paella/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arcester.github.io/paella/"/>
+  </url>
+  <url>
+    <loc>https://arcester.github.io/connecter/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arcester.github.io/connecter/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arcester.github.io/connecter/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arcester.github.io/connecter/"/>
+  </url>
+  <url>
+    <loc>https://arcester.github.io/connecter/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arcester.github.io/connecter/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arcester.github.io/connecter/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arcester.github.io/connecter/"/>
+  </url>
+</urlset>

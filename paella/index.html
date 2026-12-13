@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Paella — A thermostat for your fanless MacBook Air</title>
-  <meta name="description" content="Paella is a free macOS menu bar app that keeps your fanless MacBook Air at the temperature you choose by gently slowing down the apps that heat it up.">
+  <meta name="description" content="Free Mac menu bar app that stops your fanless MacBook Air from overheating by gently slowing down the apps that heat up the chip.">
   <link rel="canonical" href="https://arcester.github.io/paella/">
   <link rel="alternate" hreflang="en" href="https://arcester.github.io/paella/">
   <link rel="alternate" hreflang="es" href="https://arcester.github.io/paella/es/">
@@ -16,10 +16,17 @@
   <meta name="theme-color" content="#4a1a06">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://arcester.github.io/paella/">
-  <meta property="og:title" content="Paella">
+  <meta property="og:site_name" content="Paella">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:title" content="Paella — A thermostat for your fanless MacBook Air">
   <meta property="og:description" content="A menu bar thermostat for your fanless MacBook Air. Install it with Homebrew.">
-  <meta property="og:image" content="https://arcester.github.io/paella/og-icon.png">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="https://arcester.github.io/paella/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Paella, a menu bar thermostat for the fanless MacBook Air">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Paella", "url": "https://arcester.github.io/paella/", "description": "Free Mac menu bar app that stops your fanless MacBook Air from overheating by gently slowing down the apps that heat up the chip.", "inLanguage": "en", "applicationCategory": "UtilitiesApplication", "operatingSystem": "macOS 14 Sonoma or later (Apple silicon)", "downloadUrl": "https://github.com/arcester/paella/releases/latest", "installUrl": "https://github.com/arcester/paella#install", "image": "https://arcester.github.io/paella/icon.png", "screenshot": "https://arcester.github.io/paella/og-card.png", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "license": "https://github.com/arcester/paella/blob/main/LICENSE", "codeRepository": "https://github.com/arcester/paella", "author": {"@type": "Person", "name": "Guzmán Arce", "url": "https://arcesaez.com/"}}</script>
   <script>document.documentElement.classList.replace('no-js', 'js')</script>
   <!-- Página generada por tools/paella/build.py: edita template.html e i18n.json, no este archivo. -->
   <style>
@@ -521,11 +528,12 @@
     <section class="section faq" id="faq">
       <h2 class="rv">Frequently asked questions</h2>
       <p class="lead rv">What people usually ask before installing it.</p>
-      <details class="rv"><summary>Which Macs is it for?</summary><p>Paella is designed for Apple silicon MacBook Air models, which have no fan. It needs macOS 14 Sonoma or later.</p></details>
+      <details class="rv"><summary>Which Macs is it for?</summary><p>Paella is designed for Apple silicon MacBook Air models (M1 and later), which have no fan. It needs macOS 14 Sonoma or later.</p></details>
       <details class="rv"><summary>Why isn’t it on the Mac App Store?</summary><p>To read the temperature sensors Paella uses private macOS APIs, and it needs to pause other apps. Neither is allowed inside the App Store sandbox, so it’s distributed with Homebrew instead, signed and notarized by Apple.</p></details>
       <details class="rv"><summary>Is it safe to pause apps?</summary><p>Paella uses the same signals macOS uses to suspend and resume processes, for fractions of a second at a time. It leaves the app you’re using and system processes alone, and resumes everything when it stops.</p></details>
       <details class="rv"><summary>Will my Mac be slower?</summary><p>Only the processes heating the chip, and only while it’s above your target. Without Paella, macOS throttles the whole chip once it gets hot enough, including the app in front of you.</p></details>
       <details class="rv"><summary>Which languages is it available in?</summary><p>English, Spanish, French, German, Italian, Brazilian Portuguese, Japanese and Simplified Chinese.</p></details>
+      <details class="rv"><summary>Does it stop my MacBook Air from overheating and throttling?</summary><p>It stops the heat from building up to the point where macOS throttles the whole chip. The total work your Mac can do stays limited by the lack of a fan; what changes is who slows down: the background apps heating it up, not the one you’re using.</p></details>
       <details class="rv"><summary>How do I update or uninstall it?</summary><p><code>brew upgrade --cask paella</code> updates it and <code>brew uninstall --cask paella</code> removes it. If you installed the Low Power Mode rule or the watchdog, remove them from Settings first.</p></details>
     </section>
 

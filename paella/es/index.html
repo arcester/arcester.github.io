@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Paella — Un termostato para tu MacBook Air sin ventilador</title>
-  <meta name="description" content="Paella es una app gratuita para la barra de menús de macOS que mantiene tu MacBook Air sin ventilador a la temperatura que elijas, frenando con suavidad las apps que lo calientan.">
+  <meta name="description" content="App gratuita de barra de menús que evita que tu MacBook Air sin ventilador se sobrecaliente, frenando con suavidad las apps que calientan el chip.">
   <link rel="canonical" href="https://arcester.github.io/paella/es/">
   <link rel="alternate" hreflang="en" href="https://arcester.github.io/paella/">
   <link rel="alternate" hreflang="es" href="https://arcester.github.io/paella/es/">
@@ -16,10 +16,17 @@
   <meta name="theme-color" content="#4a1a06">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://arcester.github.io/paella/es/">
-  <meta property="og:title" content="Paella">
+  <meta property="og:site_name" content="Paella">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:title" content="Paella — Un termostato para tu MacBook Air sin ventilador">
   <meta property="og:description" content="Un termostato en la barra de menús para tu MacBook Air sin ventilador. Instálalo con Homebrew.">
-  <meta property="og:image" content="https://arcester.github.io/paella/og-icon.png">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="https://arcester.github.io/paella/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Paella, un termostato en la barra de menús para el MacBook Air sin ventilador">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Paella", "url": "https://arcester.github.io/paella/es/", "description": "App gratuita de barra de menús que evita que tu MacBook Air sin ventilador se sobrecaliente, frenando con suavidad las apps que calientan el chip.", "inLanguage": "es", "applicationCategory": "UtilitiesApplication", "operatingSystem": "macOS 14 Sonoma or later (Apple silicon)", "downloadUrl": "https://github.com/arcester/paella/releases/latest", "installUrl": "https://github.com/arcester/paella#install", "image": "https://arcester.github.io/paella/icon.png", "screenshot": "https://arcester.github.io/paella/og-card.png", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "license": "https://github.com/arcester/paella/blob/main/LICENSE", "codeRepository": "https://github.com/arcester/paella", "author": {"@type": "Person", "name": "Guzmán Arce", "url": "https://arcesaez.com/"}}</script>
   <script>document.documentElement.classList.replace('no-js', 'js')</script>
   <!-- Página generada por tools/paella/build.py: edita template.html e i18n.json, no este archivo. -->
   <style>
@@ -521,11 +528,12 @@
     <section class="section faq" id="faq">
       <h2 class="rv">Preguntas frecuentes</h2>
       <p class="lead rv">Lo que se suele preguntar antes de instalarlo.</p>
-      <details class="rv"><summary>¿Para qué Mac es?</summary><p>Paella está pensado para los MacBook Air con Apple silicon, que no tienen ventilador. Necesita macOS 14 Sonoma o posterior.</p></details>
+      <details class="rv"><summary>¿Para qué Mac es?</summary><p>Paella está pensado para los MacBook Air con Apple silicon (M1 y posteriores), que no tienen ventilador. Necesita macOS 14 Sonoma o posterior.</p></details>
       <details class="rv"><summary>¿Por qué no está en el Mac App Store?</summary><p>Para leer los sensores de temperatura Paella usa API privadas de macOS, y necesita pausar otras apps. Ninguna de las dos cosas se permite dentro del sandbox del App Store, así que se distribuye con Homebrew, firmado y notarizado por Apple.</p></details>
       <details class="rv"><summary>¿Es seguro pausar apps?</summary><p>Paella usa las mismas señales con las que macOS suspende y reanuda procesos, durante fracciones de segundo cada vez. No toca la app que estás usando ni los procesos del sistema, y lo reanuda todo cuando se detiene.</p></details>
       <details class="rv"><summary>¿Irá más lento mi Mac?</summary><p>Solo los procesos que calientan el chip, y solo mientras supera tu objetivo. Sin Paella, macOS frena el chip entero cuando se calienta lo suficiente, incluida la app que tienes delante.</p></details>
       <details class="rv"><summary>¿En qué idiomas está?</summary><p>Español, inglés, francés, alemán, italiano, portugués de Brasil, japonés y chino simplificado.</p></details>
+      <details class="rv"><summary>¿Evita que mi MacBook Air se sobrecaliente y se ralentice?</summary><p>Evita que el calor se acumule hasta que macOS frene el chip entero. Sin ventilador, el trabajo total que puede hacer tu Mac sigue teniendo un límite; lo que cambia es quién se frena: las apps de fondo que lo calientan, no la que estás usando.</p></details>
       <details class="rv"><summary>¿Cómo lo actualizo o lo desinstalo?</summary><p><code>brew upgrade --cask paella</code> lo actualiza y <code>brew uninstall --cask paella</code> lo quita. Si instalaste la regla del modo de bajo consumo o el vigilante, quítalos antes desde Ajustes.</p></details>
     </section>
 

@@ -24,6 +24,27 @@ strings = json.loads((HERE / 'i18n.json').read_text(encoding='utf-8'))
 for lang, s in strings.items():
     s = {**s, 'site': SITE, 'url': SITE + s['path'], 'gh_repo': GH_REPO, 'counter_key': COUNTER_KEY,
          'js_strings': json.dumps(s['js_strings'], ensure_ascii=False)}
+    # Datos estructurados (Schema.org) para buscadores; se genera aquí para que el escape JSON sea correcto.
+    ld = {
+        '@context': 'https://schema.org',
+        '@type': 'SoftwareApplication',
+        'name': 'Paella',
+        'url': s['url'],
+        'description': s['desc'],
+        'inLanguage': s['lang'],
+        'applicationCategory': 'UtilitiesApplication',
+        'operatingSystem': 'macOS 14 Sonoma or later (Apple silicon)',
+        'downloadUrl': f'https://github.com/{GH_REPO}/releases/latest',
+        'installUrl': f'https://github.com/{GH_REPO}#install',
+        'image': SITE + 'icon.png',
+        'screenshot': SITE + 'og-card.png',
+        'isAccessibleForFree': True,
+        'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'EUR'},
+        'license': f'https://github.com/{GH_REPO}/blob/main/LICENSE',
+        'codeRepository': f'https://github.com/{GH_REPO}',
+        'author': {'@type': 'Person', 'name': 'Guzmán Arce', 'url': 'https://arcesaez.com/'},
+    }
+    s['ld_json'] = json.dumps(ld, ensure_ascii=False).replace('</', '<\\/')
 
     def sub(m):
         key = m.group(1)
