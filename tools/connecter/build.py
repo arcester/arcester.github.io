@@ -27,6 +27,28 @@ strings = json.loads((HERE / 'i18n.json').read_text(encoding='utf-8'))
 
 for lang, s in strings.items():
     s = {**s, 'site': SITE, 'url': SITE + s['path'], 'gh_repo': GH_REPO, 'counter_key': COUNTER_KEY, 'appstore': APP_STORE}
+    # Datos estructurados (Schema.org) para buscadores; se genera aquí para que el escape JSON sea correcto.
+    ld = {
+        '@context': 'https://schema.org',
+        '@type': 'SoftwareApplication',
+        'name': 'Connecter',
+        'url': s['url'],
+        'description': s['desc'],
+        'inLanguage': s['lang'],
+        'applicationCategory': 'UtilitiesApplication',
+        'operatingSystem': 'macOS 26 Tahoe or later',
+        'downloadUrl': APP_STORE,
+        'installUrl': APP_STORE,
+        'image': SITE + 'icon.png',
+        'screenshot': SITE + 'img/window.webp',
+        'isAccessibleForFree': True,
+        'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'EUR'},
+        'license': 'https://www.apache.org/licenses/LICENSE-2.0',
+        'codeRepository': f'https://github.com/{GH_REPO}',
+        'sameAs': [APP_STORE, f'https://github.com/{GH_REPO}'],
+        'author': {'@type': 'Person', 'name': 'Guzmán Arce', 'url': 'https://arcesaez.com/'},
+    }
+    s['ld_json'] = json.dumps(ld, ensure_ascii=False).replace('</', '<\\/')
 
     def sub(m):
         key = m.group(1)
