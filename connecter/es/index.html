@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Connecter — Tus unidades de red, siempre conectadas</title>
-  <meta name="description" content="Connecter es una utilidad de la barra de menús de macOS que monta y vigila tus carpetas compartidas SMB automáticamente.">
+  <title>Connecter — Tus unidades de red y NAS, siempre en tu Mac</title>
+  <meta name="description" content="App gratuita y de código abierto de barra de menús para Mac que mantiene montadas tus carpetas SMB y tu NAS: al arrancar, tras el reposo y al cambiar de red.">
   <link rel="canonical" href="https://arcester.github.io/connecter/es/">
   <link rel="alternate" hreflang="en" href="https://arcester.github.io/connecter/">
   <link rel="alternate" hreflang="es" href="https://arcester.github.io/connecter/es/">
@@ -16,10 +16,17 @@
   <meta name="theme-color" content="#0b1d4f">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://arcester.github.io/connecter/es/">
-  <meta property="og:title" content="Connecter">
+  <meta property="og:site_name" content="Connecter">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:title" content="Connecter — Tus unidades de red y NAS, siempre en tu Mac">
   <meta property="og:description" content="Una preocupación menos: tus unidades de red SMB, siempre conectadas en tu Mac.">
-  <meta property="og:image" content="https://arcester.github.io/connecter/og-icon.png">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="https://arcester.github.io/connecter/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Connecter, una app de la barra de menús del Mac que mantiene montadas tus carpetas SMB y tu NAS">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Connecter", "url": "https://arcester.github.io/connecter/es/", "description": "App gratuita y de código abierto de barra de menús para Mac que mantiene montadas tus carpetas SMB y tu NAS: al arrancar, tras el reposo y al cambiar de red.", "inLanguage": "es", "applicationCategory": "UtilitiesApplication", "operatingSystem": "macOS 26 Tahoe or later", "downloadUrl": "https://apps.apple.com/app/id6829888591", "installUrl": "https://apps.apple.com/app/id6829888591", "image": "https://arcester.github.io/connecter/icon.png", "screenshot": "https://arcester.github.io/connecter/img/window.webp", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "license": "https://www.apache.org/licenses/LICENSE-2.0", "codeRepository": "https://github.com/arcester/connecter", "sameAs": ["https://apps.apple.com/app/id6829888591", "https://github.com/arcester/connecter"], "author": {"@type": "Person", "name": "Guzmán Arce", "url": "https://arcesaez.com/"}}</script>
   <script>document.documentElement.classList.replace('no-js', 'js')</script>
   <!-- Página generada por tools/connecter/build.py: edita template.html e i18n.json, no este archivo. -->
   <style>
@@ -438,7 +445,7 @@
         <a class="btn btn-primary" href="#download">Descargar</a>
         <a class="btn btn-ghost" href="#features">Ver funciones</a>
       </div>
-      <p class="req">Requiere macOS 26 Tahoe o posterior · 8 idiomas</p>
+      <p class="req">Gratis · Requiere macOS 26 Tahoe o posterior · 8 idiomas</p>
     </div>
 
     <div class="stage" id="stage" role="img" aria-label="Animación: Connecter añade el recurso «fotos», que el Finder ya tiene montado, y luego monta «video» desde la barra de menús y macOS lo muestra en el escritorio.">
@@ -592,14 +599,14 @@
     <section class="section faq" id="faq">
       <h2 class="rv">Preguntas frecuentes</h2>
       <p class="lead rv">Lo que suele preguntarse antes de instalarla.</p>
-      <details class="rv"><summary>¿Qué tipo de carpetas compartidas admite?</summary><p>Carpetas compartidas por SMB, el protocolo que usan la mayoría de NAS (Synology, QNAP…), servidores Windows y otros Mac.</p></details>
+      <details class="rv"><summary>¿Qué tipo de carpetas compartidas admite?</summary><p>Carpetas compartidas por SMB, el protocolo que usan la mayoría de NAS (Synology, QNAP, TrueNAS, Unraid…), servidores Windows y otros Mac.</p></details>
       <details class="rv"><summary>¿Qué versión de macOS necesito?</summary><p>macOS 26 Tahoe o posterior.</p></details>
       <details class="rv"><summary>¿En qué idiomas está?</summary><p>Español, inglés, alemán, francés, italiano, portugués de Brasil, japonés y chino simplificado. Connecter usa el idioma de tu Mac.</p></details>
       <details class="rv"><summary>¿Qué pasa si cierro la tapa o cambio de Wi‑Fi?</summary><p>Al despertar el Mac o al detectar un cambio de red, Connecter vuelve a montar tus carpetas automáticamente. Si no hay conexión, pausa los intentos hasta que vuelva.</p></details>
       <details class="rv"><summary>¿Puedo evitar que un servidor se reconecte solo?</summary><p>Sí. Cada servidor tiene su modo. <strong>Auto</strong> vigila el servidor y monta sus recursos cada vez que responde. <strong>Pausa</strong> los desmonta y deja de comprobarlos hasta que vuelvas a activarlo.</p></details>
       <details class="rv"><summary>¿Tengo que escribir cada carpeta a mano?</summary><p>No. Pulsa + y elige el servidor: las carpetas de ese servidor que ya tenga montadas el Finder aparecen marcadas, y «Elegir recursos…» abre la lista de macOS con todas las demás. También puedes escribir el nombre de una. Si el servidor ya tiene usuario y contraseña en Connecter, las nuevas los usan; si no, los que escribas pasan a ser los del servidor. Deja la contraseña vacía para usar la que ya guardó el Finder. Si ya habías usado Connecter, en Ajustes › Llavero también puedes recuperar tus carpetas a partir de las guardadas en el Llavero.</p></details>
       <details class="rv"><summary>¿Dónde se guardan mis contraseñas?</summary><p>Únicamente en el Llavero de macOS, el mismo sistema que usa el propio sistema operativo para tus contraseñas.</p></details>
-      <details class="rv"><summary>¿Dónde puedo conseguirla?</summary><p>Connecter ya está disponible en el <a href="https://apps.apple.com/app/id6829888591">Mac App Store</a>.</p></details>
+      <details class="rv"><summary>¿Es gratis y dónde puedo conseguirla?</summary><p>Connecter es gratuita en el <a href="https://apps.apple.com/app/id6829888591">Mac App Store</a>, sin compras dentro de la app. Además es de código abierto: el código está <a href="https://github.com/arcester/connecter">en GitHub</a>.</p></details>
     </section>
 
     <section class="section" id="support">

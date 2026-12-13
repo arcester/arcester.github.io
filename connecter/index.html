@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Connecter — Your network drives, always connected</title>
-  <meta name="description" content="Connecter is a macOS menu bar utility that mounts and monitors your SMB network shares automatically.">
+  <title>Connecter — Your NAS and SMB drives, always connected on Mac</title>
+  <meta name="description" content="Free, open-source Mac menu bar app that keeps your NAS and SMB shares mounted: at login, after sleep and whenever the network changes.">
   <link rel="canonical" href="https://arcester.github.io/connecter/">
   <link rel="alternate" hreflang="en" href="https://arcester.github.io/connecter/">
   <link rel="alternate" hreflang="es" href="https://arcester.github.io/connecter/es/">
@@ -16,10 +16,17 @@
   <meta name="theme-color" content="#0b1d4f">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://arcester.github.io/connecter/">
-  <meta property="og:title" content="Connecter">
+  <meta property="og:site_name" content="Connecter">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:title" content="Connecter — Your NAS and SMB drives, always connected on Mac">
   <meta property="og:description" content="One less worry: your SMB network drives, always connected on your Mac.">
-  <meta property="og:image" content="https://arcester.github.io/connecter/og-icon.png">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="https://arcester.github.io/connecter/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Connecter, a Mac menu bar app that keeps your NAS and SMB shares mounted">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Connecter", "url": "https://arcester.github.io/connecter/", "description": "Free, open-source Mac menu bar app that keeps your NAS and SMB shares mounted: at login, after sleep and whenever the network changes.", "inLanguage": "en", "applicationCategory": "UtilitiesApplication", "operatingSystem": "macOS 26 Tahoe or later", "downloadUrl": "https://apps.apple.com/app/id6829888591", "installUrl": "https://apps.apple.com/app/id6829888591", "image": "https://arcester.github.io/connecter/icon.png", "screenshot": "https://arcester.github.io/connecter/img/window.webp", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "license": "https://www.apache.org/licenses/LICENSE-2.0", "codeRepository": "https://github.com/arcester/connecter", "sameAs": ["https://apps.apple.com/app/id6829888591", "https://github.com/arcester/connecter"], "author": {"@type": "Person", "name": "Guzmán Arce", "url": "https://arcesaez.com/"}}</script>
   <script>document.documentElement.classList.replace('no-js', 'js')</script>
   <!-- Página generada por tools/connecter/build.py: edita template.html e i18n.json, no este archivo. -->
   <style>
@@ -438,7 +445,7 @@
         <a class="btn btn-primary" href="#download">Download</a>
         <a class="btn btn-ghost" href="#features">See features</a>
       </div>
-      <p class="req">Requires macOS 26 Tahoe or later · 8 languages</p>
+      <p class="req">Free · Requires macOS 26 Tahoe or later · 8 languages</p>
     </div>
 
     <div class="stage" id="stage" role="img" aria-label="Animation: Connecter adds the “fotos” share that Finder already has mounted, then mounts the “video” share from the menu bar and macOS shows it on the desktop.">
@@ -592,14 +599,14 @@
     <section class="section faq" id="faq">
       <h2 class="rv">Frequently asked questions</h2>
       <p class="lead rv">What people usually ask before installing it.</p>
-      <details class="rv"><summary>What kind of shares does it support?</summary><p>Shares over SMB, the protocol used by most NAS devices (Synology, QNAP…), Windows servers and other Macs.</p></details>
+      <details class="rv"><summary>What kind of shares does it support?</summary><p>Shares over SMB, the protocol used by most NAS devices (Synology, QNAP, TrueNAS, Unraid…), Windows servers and other Macs.</p></details>
       <details class="rv"><summary>Which version of macOS do I need?</summary><p>macOS 26 Tahoe or later.</p></details>
       <details class="rv"><summary>Which languages is it available in?</summary><p>English, Spanish, German, French, Italian, Brazilian Portuguese, Japanese and Simplified Chinese. Connecter uses your Mac’s language.</p></details>
       <details class="rv"><summary>What happens if I close the lid or switch Wi‑Fi networks?</summary><p>When your Mac wakes up or the network changes, Connecter mounts your shares again automatically. If there’s no connection, it pauses until the network comes back.</p></details>
       <details class="rv"><summary>Can I stop a server from reconnecting on its own?</summary><p>Yes. Every server has its own mode. <strong>Auto</strong> watches the server and mounts its shares whenever it answers. <strong>Pause</strong> unmounts them and stops checking until you switch it back.</p></details>
       <details class="rv"><summary>Do I have to type in every share by hand?</summary><p>No. Press + and pick the server: its shares that Finder already has mounted are listed and ticked, and “Choose Shares…” opens the macOS list with all the others. You can also type one by name. If the server already has a user and password in Connecter, the new shares use them; if not, the ones you type become the server’s. Leave the password empty to use the one Finder already saved. If you’ve used Connecter before, Settings › Keychain can also restore your shares from the ones saved in the Keychain.</p></details>
       <details class="rv"><summary>Where are my passwords stored?</summary><p>Only in the macOS Keychain, the same system macOS itself uses for your passwords.</p></details>
-      <details class="rv"><summary>Where can I get it?</summary><p>Connecter is available now on the <a href="https://apps.apple.com/app/id6829888591">Mac App Store</a>.</p></details>
+      <details class="rv"><summary>Is it free, and where can I get it?</summary><p>Connecter is free on the <a href="https://apps.apple.com/app/id6829888591">Mac App Store</a>, with no in-app purchases. It’s also open source: the code is <a href="https://github.com/arcester/connecter">on GitHub</a>.</p></details>
     </section>
 
     <section class="section" id="support">

@@ -16,6 +16,7 @@ Las dos páginas (`connecter/index.html` y `connecter/es/index.html`) se generan
 - `tools/connecter/template.html`: estructura, estilos y animaciones.
 - `tools/connecter/i18n.json`: todos los textos, en inglés y en español.
 - `tools/connecter/wallpaper.py`: genera `connecter/img/wall.webp`, el fondo abstracto de la portada.
+- `tools/connecter/og_card.py`: genera `connecter/og-card.png`, la imagen de 1200×630 que se ve al compartir el enlace.
 
 Tras cualquier cambio: `python3 tools/connecter/build.py`
 
