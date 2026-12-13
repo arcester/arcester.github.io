@@ -16,10 +16,17 @@
   <meta name="theme-color" content="#4a1a06">
   <meta property="og:type" content="website">
   <meta property="og:url" content="{{url}}">
-  <meta property="og:title" content="Paella">
+  <meta property="og:site_name" content="Paella">
+  <meta property="og:locale" content="{{og_locale}}">
+  <meta property="og:locale:alternate" content="{{og_locale_alt}}">
+  <meta property="og:title" content="{{title}}">
   <meta property="og:description" content="{{og_desc}}">
-  <meta property="og:image" content="{{site}}og-icon.png">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="{{site}}og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{og_image_alt}}">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{{ld_json}}</script>
   <script>document.documentElement.classList.replace('no-js', 'js')</script>
   <!-- Página generada por tools/paella/build.py: edita template.html e i18n.json, no este archivo. -->
   <style>
@@ -526,6 +533,7 @@
       <details class="rv"><summary>{{q3}}</summary><p>{{a3}}</p></details>
       <details class="rv"><summary>{{q4}}</summary><p>{{a4}}</p></details>
       <details class="rv"><summary>{{q5}}</summary><p>{{a5}}</p></details>
+      <details class="rv"><summary>{{q7}}</summary><p>{{a7}}</p></details>
       <details class="rv"><summary>{{q6}}</summary><p>{{a6}}</p></details>
     </section>
 

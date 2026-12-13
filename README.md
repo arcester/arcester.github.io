@@ -26,6 +26,8 @@ Igual que Connecter: `paella/index.html` y `paella/es/index.html` se generan.
 - `tools/paella/template.html`: estructura, estilos y animaciones (menú simulado y curva de temperatura).
 - `tools/paella/i18n.json`: todos los textos, en inglés y en español.
 - `tools/paella/wallpaper.py`: genera `paella/img/wall.webp`, el fondo en tonos azafrán.
+- `tools/paella/og_card.py`: genera `paella/og-card.png`, la imagen de 1200×630 que se ve al compartir el enlace.
+- `robots.txt` y `sitemap.xml` (en la raíz) son para buscadores: si se añade una página, añádela también al sitemap.
 
 Tras cualquier cambio: `python3 tools/paella/build.py`
 
